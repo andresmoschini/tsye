@@ -7,7 +7,9 @@ class: center, middle, inverse
 
 Prospectiva del rol docente y la IA en materias universitarias avanzadas
 
-Andrés Moschini, 27/9/2025
+Andrés Moschini
+
+28 de septiembre 2025
 
 ---
 name: materias-avanzadas
