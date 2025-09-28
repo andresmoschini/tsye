@@ -14,18 +14,18 @@ Andrés Moschini
 ---
 name: materias-avanzadas
 layout: false
-## 📚 El rol docente y la IA en materias universitarias avanzadas
+## El rol docente y la IA en materias universitarias avanzadas 📚
 
 Nos limitaremos a prospectar acerca de la interacción docente-alumno-IA en materias universitarias avanzadas donde, claramente, esa interacción es muy diferente a la que se daría en otros niveles de enseñanza.
 
 Las características de estas materias son:
 
-* **Profundización en áreas específicas 🔍:** se enfocan en subcampos importantes de la carrera.
-* **Orientación práctica 🛠️:** trabajan proyectos, casos de estudio o laboratorios que simulan escenarios reales.
-* **Resolución de problemas complejos 🧩:** las respuestas no son triviales ni siempre correctas o incorrectas, se valoran análisis y justificación.
-* **Integración parcial de conocimientos previos 🔗:** conectan varias materias anteriores.
-* **Énfasis en autonomía y responsabilidad 🛡️:** el estudiante toma decisiones de diseño, planificación o estrategia.
-* **Evaluación más flexible y aplicada 📝:** informes, proyectos, presentaciones y participación activa más que exámenes teóricos.
+* 🔍 **Profundización en áreas específicas:** se enfocan en subcampos importantes de la carrera.
+* 🛠️ **Orientación práctica:** trabajan proyectos, casos de estudio o laboratorios que simulan escenarios reales.
+* 🧩 **Resolución de problemas complejos:** las respuestas no son triviales ni siempre correctas o incorrectas, se valoran análisis y justificación.
+* 🔗 **Integración parcial de conocimientos previos:** conectan varias materias anteriores.
+* 🛡️ **Énfasis en autonomía y responsabilidad:** el estudiante toma decisiones de diseño, planificación o estrategia.
+* 📝 **Evaluación más flexible y aplicada:** informes, proyectos, presentaciones y participación activa más que exámenes teóricos.
 
 
 ---
