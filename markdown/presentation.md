@@ -131,7 +131,9 @@ class: center, middle, inverse
 ---
 name: prospeccion-1
 layout: false
-# Prospección de la dinámica del aula 🏫
+# Mi aula en 2027 🏫
+
+Más allá de las tendencias generales, esta es mi propuesta concreta de cómo funcionaría mi aula en 2027:
 
 * El docente deja de ser transmisor de contenidos y se convierte en **diseñador de experiencias, mentor y guía crítico 🎓✨**, fomentando el pensamiento crítico y las habilidades socioemocionales.
 
